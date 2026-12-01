@@ -1,8 +1,8 @@
 class Scrapling < Formula
   desc "Adaptive web scraping framework and CLI — installed with a private, vendored Python runtime"
   homepage "https://github.com/D4Vinci/Scrapling"
-  url "https://files.pythonhosted.org/packages/eb/db/d961321c017e6a185a08816830c27941602b0da43ef797cfd2906d0ef17b/scrapling-0.5.1.tar.gz"
-  sha256 "210e2b96cf2a67b0bb77e3671b2767bbad4ba41444b9a12adea7fd735b8cabaa"
+  url "https://files.pythonhosted.org/packages/36/0d/16f4c8649a67c1a1f00113cb41cb6a45ed71ceda3858370256c256497a19/scrapling-0.5.2.tar.gz"
+  sha256 "fb5af283fe0ec89b261e5097cd7a762829ff123f6295f245041d5eb43d1c73cd"
   license "BSD-3-Clause"
 
   livecheck do
@@ -16,12 +16,12 @@ class Scrapling < Formula
   resource "python" do
     on_macos do
       on_arm do
-        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-aarch64-apple-darwin-install_only_stripped.tar.gz"
-        sha256 "296f0903cccda15a5c9d3d8393cd2204718aeffd9b095a00f812d75c7b1c0967"
+        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.13.18%2B20261201-aarch64-apple-darwin-install_only_stripped.tar.gz"
+        sha256 "268742d897c489ab565f7d6d00079ddf27cf5960abae4901dfb9abe51a774474"
       end
       on_intel do
-        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.13.18%2B20261124-x86_64-apple-darwin-install_only_stripped.tar.gz"
-        sha256 "bb16e167ec9e38368118ce3e43ba2c7852fea2cdba16e1852555a8997747f78a"
+        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.13.18%2B20261201-x86_64-apple-darwin-install_only_stripped.tar.gz"
+        sha256 "da5273ffab2c8ea9dcade58c3f9fbf9df8cc43c7838b7d1e65b0a00b8c2e4e06"
       end
     end
   end
@@ -29,12 +29,12 @@ class Scrapling < Formula
   resource "uv" do
     on_macos do
       on_arm do
-        url "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-apple-darwin.tar.gz"
-        sha256 "e419bf07533bdbf48795fc793601c834dd79db57a8c49ce8e25cfe3a8639958d"
+        url "https://github.com/astral-sh/uv/releases/download/0.13.11/uv-aarch64-apple-darwin.tar.gz"
+        sha256 "616883f2325f29ae6788147da00ad262cadd54eae17c8c79c61f848697deefbd"
       end
       on_intel do
-        url "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-apple-darwin.tar.gz"
-        sha256 "153e03197588204c04fc4c81cc4bafbfa4280222a385e4ee36a87aeec0ae63b4"
+        url "https://github.com/astral-sh/uv/releases/download/0.13.11/uv-x86_64-apple-darwin.tar.gz"
+        sha256 "f93134a5a7dd5b7f157e90c7ba1658576f8dabeb30783f24db33d933dae92ac7"
       end
     end
   end
