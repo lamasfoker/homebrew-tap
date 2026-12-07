@@ -17,12 +17,12 @@ class Intelephense < Formula
   resource "node" do
     on_macos do
       on_arm do
-        url "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz"
-        sha256 "aec2514ea1ceb2ba52455e9ec65986f6749a06dd759e5db2a72e6889668c9735"
+        url "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz"
+        sha256 "1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe"
       end
       on_intel do
-        url "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-x64.tar.gz"
-        sha256 "82bb96078a24ca50b9c9a38f2379e6be6d87171fcd400fc14c8934b3bce96e2f"
+        url "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz"
+        sha256 "beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74ce8"
       end
     end
   end
