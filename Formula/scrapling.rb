@@ -1,8 +1,8 @@
 class Scrapling < Formula
   desc "Adaptive web scraping framework and CLI — installed with a private, vendored Python runtime"
   homepage "https://github.com/D4Vinci/Scrapling"
-  url "https://files.pythonhosted.org/packages/36/0d/16f4c8649a67c1a1f00113cb41cb6a45ed71ceda3858370256c256497a19/scrapling-0.5.2.tar.gz"
-  sha256 "fb5af283fe0ec89b261e5097cd7a762829ff123f6295f245041d5eb43d1c73cd"
+  url "https://files.pythonhosted.org/packages/b0/a2/c1be86397e8347f4e19dbfa112448aa3b8276161b3284feadcb57bf8990d/scrapling-0.5.3.tar.gz"
+  sha256 "55f5b152a364a767fea16d53499cb3e951d6fa44559f9182b11904ab2ac5cffb"
   license "BSD-3-Clause"
 
   livecheck do
