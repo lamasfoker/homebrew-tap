@@ -5,11 +5,10 @@ lamasfoker's Homebrew tap. The formulas are unofficial.
 | Formula | What it installs |
 | --- | --- |
 | `intelephense` | [Intelephense](https://intelephense.com), the PHP language server |
-| `trail-code` | [Trail-Code](https://github.com/trailhq/Trail-Code), the context layer for coding agents (the `trail` command) |
 | `lighthouse` | [Lighthouse](https://github.com/GoogleChrome/lighthouse), the Google web page auditor |
 | `scrapling` | [Scrapling](https://github.com/D4Vinci/Scrapling), the web scraping framework and its `scrapling` CLI |
 
-Each formula is installed with a **private, vendored runtime**: Node.js for `intelephense` and `trail-code`,
+Each formula is installed with a **private, vendored runtime**: Node.js for `intelephense` and `lighthouse`,
 Python for `scrapling`. It never touches any Node.js or Python you have on `PATH` (system, nvm, volta, pyenv,
 etc). `brew uninstall` removes it all cleanly, except the `scrapling` browsers (see below).
 
@@ -18,7 +17,6 @@ etc). `brew uninstall` removes it all cleanly, except the `scrapling` browsers (
 ```sh
 brew tap lamasfoker/tap
 brew install intelephense
-brew install trail-code
 brew install lamasfoker/tap/lighthouse
 brew install scrapling
 ```
@@ -51,20 +49,6 @@ intelephense --pipe=<name>
 See [intelephense-docs](https://github.com/bmewburn/intelephense-docs) for editor-specific setup
 and configuration options.
 
-## trail-code
-
-```sh
-trail init   # in a repo, to wire trail into your agents
-```
-
-- The install compiles native tree-sitter modules, so the Xcode Command Line Tools must be installed.
-- `brew install` sends no install telemetry (`DO_NOT_TRACK=1` during the install). To change
-  telemetry at runtime, use `trail telemetry`.
-- Upgrade with `brew upgrade trail-code`. `trail upgrade` runs `npm install -g` and would install a
-  second copy.
-- The `trail` command runs on the vendored Node.js. The agent hooks that `trail init` writes are
-  run by the agent with the `node` on your `PATH`, so you need a Node.js >= 20 for them.
-
 ## lighthouse
 
 ```sh
@@ -89,12 +73,11 @@ scrapling extract get 'https://example.com' page.md --ai-targeted
 
 ## Updates
 
-Four workflows check npm or PyPI, rebuild and test the formula, and open a self-merging PR when the build
+Three workflows check npm or PyPI, rebuild and test the formula, and open a self-merging PR when the build
 passes. Each also keeps its own vendored runtime pinned (Node.js LTS, or Python 3.13 and uv for `scrapling`).
 
 | Workflow | Formula | Schedule | Run manually |
 | --- | --- | --- | --- |
 | `.github/workflows/update-intelephense.yml` | `intelephense` | weekly | `gh workflow run update-intelephense.yml` |
-| `.github/workflows/update-trail-code.yml` | `trail-code` | daily | `gh workflow run update-trail-code.yml` |
 | `.github/workflows/update-lighthouse.yml` | `lighthouse` | weekly | `gh workflow run update-lighthouse.yml` |
 | `.github/workflows/update-scrapling.yml` | `scrapling` | daily | `gh workflow run update-scrapling.yml` |
