@@ -16,12 +16,12 @@ class Scrapling < Formula
   resource "python" do
     on_macos do
       on_arm do
-        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.13.18%2B20261210-aarch64-apple-darwin-install_only_stripped.tar.gz"
-        sha256 "8c4a13c2e1f8cd5baad0c25c9a0d8a68b916805d0aa1078a62861d32ec0058f1"
+        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.13.18%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz"
+        sha256 "20f92cc152f5aa46ea47acace237833feb7c1b2a538e7845cca186aa69f99041"
       end
       on_intel do
-        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.13.18%2B20261210-x86_64-apple-darwin-install_only_stripped.tar.gz"
-        sha256 "9186bdf8d0e4e64f21e878f65c9a2275787c3be4d1024307a0ca6d180ec578ac"
+        url "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.13.18%2B20261211-x86_64-apple-darwin-install_only_stripped.tar.gz"
+        sha256 "55b6910ea46be6277d7076bae8a837f941907af146cba5327076a6d3e22d63ae"
       end
     end
   end
