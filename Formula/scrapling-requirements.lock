@@ -613,9 +613,9 @@ playwright==1.66.0 \
     --hash=sha256:a4e42c37b75ba20e0944d1256b80a6e7157a409aa7bd6d9c43c82d7d8c9e255c \
     --hash=sha256:b54c2f7908be95aa443ff74fd1c0f842ca87b0bef008652c339e5ae27e48bf9d \
     --hash=sha256:fcc49836e79b31e96d8b91e7bd4059d56f74e16640a146f818a10e623a1185ee
-playwright-blocker==1.1.0 \
-    --hash=sha256:5b40a67bcf81f9116fff44190e2fdd2d9515615eaf841c9df2dfdfa95c954ca2 \
-    --hash=sha256:a0d594167ce0836f1bb8a079e900f60af74fcb47169180d9a261c2cc3e0bcf4d
+playwright-blocker==1.2.0 \
+    --hash=sha256:b7e8c2ec6123b72e2d80fbaa571ec781e3a69c142705c8b60d25e8b55ba8e538 \
+    --hash=sha256:be7cbefe0d1755165e79ad4873ac5237145083077bbb42e74f1c34e31b2c0962
 prompt-toolkit==3.0.53 \
     --hash=sha256:01c0891d7f9237d5e339f7d3e42cdae80b7534abb1c7c0e3352efba6231492f2 \
     --hash=sha256:9ec8a0ad96d5c56148b3f914aa79c1564c3fde5d2e6b876e7bc327e353cf8fa6
@@ -662,9 +662,9 @@ pygments==2.21.0 \
 scrapling==0.5.3 \
     --hash=sha256:44ad1b0b80ace60623b7d175f48d6ff34df8c2bb964a76cede9dc6b5275aae9e \
     --hash=sha256:55f5b152a364a767fea16d53499cb3e951d6fa44559f9182b11904ab2ac5cffb
-soupsieve==4.1.4 \
-    --hash=sha256:03bbb16915c1e13a4746fdc84a97e5999888aae3208516604d7bfc786aba0aef \
-    --hash=sha256:9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f
+soupsieve==4.1.5 \
+    --hash=sha256:dc826c879da19a5f4bac5bc326dbf02972eaae9fb63da33737ffa176112e073e \
+    --hash=sha256:ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646
 stack-data==0.6.3 \
     --hash=sha256:836a778de4fec4dcd1dcd89ed8abff8a221f58308462e1c4aa2a3cf30148f0b9 \
     --hash=sha256:d5558e0c25a4cb0853cddad3d77da9891a08cb85dd9f9f91b9f8cd66e511e695
