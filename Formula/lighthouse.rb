@@ -1,8 +1,8 @@
 class Lighthouse < Formula
   desc "Google Lighthouse web page auditor — installed with a private, vendored Node.js runtime"
   homepage "https://github.com/GoogleChrome/lighthouse"
-  url "https://registry.npmjs.org/lighthouse/-/lighthouse-13.7.0.tgz"
-  sha256 "32e12a632bf70e1232d17993f42a29e5292493b3e82233e8cf6aec22fbb96037"
+  url "https://registry.npmjs.org/lighthouse/-/lighthouse-13.8.0.tgz"
+  sha256 "cdafcff0a049e6290e814fc0cd01a60d2457300b9b1b5837b38d5cff16b2f5ab"
   license "Apache-2.0"
 
   livecheck do
@@ -19,12 +19,12 @@ class Lighthouse < Formula
   resource "node" do
     on_macos do
       on_arm do
-        url "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz"
-        sha256 "1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe"
+        url "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
+        sha256 "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406"
       end
       on_intel do
-        url "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz"
-        sha256 "beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74ce8"
+        url "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-x64.tar.gz"
+        sha256 "4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06"
       end
     end
   end
